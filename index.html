@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rule34 Browser</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Rule34 поиск</h1>
+        <p>Введите теги через пробел, чтобы найти посты.</p>
+      </header>
+
+      <section class="search">
+        <input
+          id="tagsInput"
+          type="text"
+          placeholder="например: catgirl solo"
+          autocomplete="off"
+        />
+        <button id="searchButton">Искать</button>
+      </section>
+
+      <section class="status" id="status"></section>
+
+      <section class="results" id="results"></section>
+
+      <footer class="pagination" id="pagination">
+        <button id="prevPage" disabled>Назад</button>
+        <span id="pageIndicator">Страница 1</span>
+        <button id="nextPage" disabled>Вперед</button>
+      </footer>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
